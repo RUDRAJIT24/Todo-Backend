@@ -5,10 +5,11 @@ import todoRoute from './src/routes/todoRoute.js'
 const app = express()
 const port = 5000
 
-dbConnect()
 
 app.use(express.json())
 app.use('/', todoRoute)
+
+dbConnect()
 
 app.listen(port, ()=>{
     console.log(`Server running at port ${port}`);
