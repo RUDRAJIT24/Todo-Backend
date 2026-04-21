@@ -1,6 +1,8 @@
 import mongoose from "mongoose"
+import dotenv from 'dotenv'
+dotenv.config()
 
-const url = 'mongodb+srv://rudrajit:rudrajit@cluster0.eavkms4.mongodb.net/'
+const url = process.env.URL
 
 export async function dbConnect() {
     try {

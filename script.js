@@ -1,9 +1,11 @@
 import express from 'express'
 import { dbConnect } from './src/config/dbConnect.js'
 import todoRoute from './src/routes/todoRoute.js'
+import dotenv from 'dotenv'
+dotenv.config()
 
 const app = express()
-const port = 5000
+const port = process.env.PORT
 
 
 app.use(express.json())
